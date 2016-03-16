@@ -1,9 +1,6 @@
 `\documentclass{article}
-
 \usepackage[chorded, italian]{songs_dpd-} %lyric, chorded, slides , rawtext , sharp
-
 \begin{document}
-
 \songsection{}
 \begin{songs}{}
 \beginsong{Aprite le porte a Cristo}[by=Marco Frisina]
