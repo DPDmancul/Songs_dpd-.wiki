@@ -1,5 +1,7 @@
-`\documentclass{article}
+```\documentclass{article}
+
 \usepackage[chorded, italian]{songs_dpd-} %lyric, chorded, slides , rawtext , sharp
+
 \begin{document}
 \songsection{}
 \begin{songs}{}
@@ -29,5 +31,5 @@ saldo e forte nella prova, confermasti i tuoi fratelli.
 \endverse
 \endsong
 \end{songs}
-\end{document}`
+\end{document}```
 
